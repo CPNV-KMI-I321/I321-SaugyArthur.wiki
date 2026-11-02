@@ -34,6 +34,7 @@ v26.13.0
 ´´´
 ## [NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 Déjà installé automatiquement via l'installeur de node js
+
 ´´´bash
 npm -v
 11.21.1
