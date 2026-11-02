@@ -4,7 +4,7 @@ Chaque paragraphe contiendra de courtes explications ainsi que des liens afin de
 
 ## [Git SCM](https://git-scm.com/)
 
-```(bas)
+```(bash)
 git version
 git version 2.51.0.windows.1
 ```
