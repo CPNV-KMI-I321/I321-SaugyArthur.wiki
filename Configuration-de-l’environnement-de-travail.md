@@ -23,5 +23,9 @@ Aller sur https://code.visualstudio.com/download. Télécharger et lancer l'inst
 
 
 ## [Node js](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+### Installation via installateur
 
+Aller sur https://nodejs.org/en/download. Télécharger et lancer l'installateur (node-v26.13.0-x64.msi)
+L'installateur installe également npm et npx et ajoute node et npm au `PATH`
 ## [NPM](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+Déjà installé automatiquement via l'installeur de node js
